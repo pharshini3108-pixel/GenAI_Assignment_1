@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "HNSW strongly outperforms state-of-the-art ANN search methods across a wide variety of datasets.",
+  "conflict_type": "definition_scope_mismatch",
+  "explanation": "Paper A claims that HNSW provides superior query speed versus recall performance across a wide variety of datasets and dimensionalities. Paper B qualifies this claim by demonstrating that HNSW's performance advantage is limited by scale; at billion-vector scales, HNSW suffers from excessive memory overhead and slow construction times, where inverted-file and quantization methods excel."
+}

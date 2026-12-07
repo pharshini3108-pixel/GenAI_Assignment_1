@@ -1,0 +1,21 @@
+{
+  "pair_id": "GenAI-pair1",
+  "domain": "databases",
+  "paper_a": {
+    "title": "The Case for Learned Index Structures",
+    "authors": "Tim Kraska, Alex Beutel, Ed H. Chi, Jeffrey Dean, Neoklis Polyzotis",
+    "year": 2018,
+    "doi_or_url": "https://arxiv.org/abs/1712.01208"
+  },
+  "paper_b": {
+    "title": "SOSD: A Benchmark for Learned Indexes",
+    "authors": "Andreas Kipf, Ryan Marcus, Alexander van Renen, Mihail Stoian, Alfons Kemper, Tim Kraska, Thomas Neumann",
+    "year": 2019,
+    "doi_or_url": "https://arxiv.org/abs/1911.13014"
+  },
+  "conflicting_claim": "Learned index structures consistently outperform traditional index structures in lookup speed and memory efficiency.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Section 3 (Range Index), Evaluation: Recursive Model Indexes (RMI) outperform cache-optimized B-Trees by up to 70% in lookup speed while saving an order of magnitude in memory on sorted real-world datasets.",
+  "evidence_b": "Section 3, Table 2: When evaluated on real-world 32-bit and 64-bit datasets against well-tuned traditional baselines (such as ART, FAST, and RadixBinarySearch), learned models like RMI and RadixSpline do not uniformly beat all traditional structures (e.g., ART outperforms all methods on the face32 dataset).",
+  "explanation": "Paper A compares learned indexes primarily against standard B-Trees and reports dramatic speedups. Paper B introduces a standardized benchmark with more diverse real-world datasets and stronger, heavily optimized traditional baselines (such as ART and FAST), demonstrating that learned indexes do not win across every data distribution or key size."
+}

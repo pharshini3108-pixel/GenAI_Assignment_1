@@ -1,0 +1,21 @@
+{
+  "pair_id": "lastname-pair3",
+  "domain": "databases",
+  "paper_a": {
+    "title": "Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs",
+    "authors": "Yu. A. Malkov, D. A. Yashunin",
+    "year": 2016,
+    "doi_or_url": "https://arxiv.org/abs/1603.09320"
+  },
+  "paper_b": {
+    "title": "Faiss: A Library for Efficient Similarity Search",
+    "authors": "Matthijs Douze, Alexandr Guzhva, Chengqi Deng, Jeff Johnson, Gergely Szilvasy, Pierre-Emmanuel Mazaré, Maria Lomeli, Lucas Hosseini, Hervé Jégou",
+    "year": 2024,
+    "doi_or_url": "https://arxiv.org/abs/2401.08281"
+  },
+  "conflicting_claim": "Pure graph-based HNSW indexes are universally superior to partition-based and quantization methods for approximate nearest neighbor vector search.",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "Section 5 (Performance Evaluation): HNSW substantially outperforms tree-based and partition-based open-source baselines in query speed vs. recall across standard million-scale vector benchmarks.",
+  "evidence_b": "Sections on Index Trade-offs and Scaling (IVF/Product Quantization vs. Graph Indexes): Shows that HNSW requires storing full uncompressed vectors plus graph links, creating prohibitive RAM overhead and slow index build times at billion-scale, where inverted-file partitioning (IVF) combined with product quantization (PQ) and GPU acceleration performs significantly better.",
+  "explanation": "Paper A evaluates HNSW on in-memory datasets where high RAM usage is not a bottleneck, concluding that graph search dominates partition-based approaches. Paper B evaluates vector indexes across varying memory budgets, build-time constraints, and billion-scale datasets, showing that IVF and quantization methods outperform HNSW when memory is constrained or GPU acceleration is used."
+}

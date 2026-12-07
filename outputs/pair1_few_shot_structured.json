@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Learned index structures consistently outperform traditional B-Tree index structures in speed and memory footprint across datasets.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A claims that learned index models outperform cache-optimized B-Trees by up to 70% in speed while saving memory on real-world datasets. Paper B introduces a standardized benchmark (SOSD) and demonstrates that learned indexes do not consistently outperform traditional index structures once those traditional baselines are properly tuned across a broader range of workloads and data distributions."
+}

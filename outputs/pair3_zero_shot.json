@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Graph-based indexes like HNSW are universally superior for large-scale approximate nearest neighbor search compared to alternative indexing structures.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A claims that the fully graph-based HNSW approach strongly outperforms existing vector search approaches in query speed versus recall across a wide variety of datasets and dimensionalities. In contrast, Paper B asserts that graph-based indexes like HNSW encounter severe memory overhead and slow construction bottlenecks when scaling to billions of vectors. Paper B argues that inverted-file partitioning paired with vector quantization and GPU acceleration is a more effective methodology for billion-scale vector search."
+}

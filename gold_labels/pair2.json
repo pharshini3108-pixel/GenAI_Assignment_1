@@ -1,0 +1,21 @@
+{
+  "pair_id": "lastname-pair2",
+  "domain": "databases",
+  "paper_a": {
+    "title": "MapReduce: Simplified Data Processing on Large Clusters",
+    "authors": "Jeffrey Dean, Sanjay Ghemawat",
+    "year": 2004,
+    "doi_or_url": "https://research.google"
+  },
+  "paper_b": {
+    "title": "A Comparison of Approaches to Large-Scale Data Analysis",
+    "authors": "Andrew Pavlo, Erik Paulson, Alexander Rasin, Daniel J. Abadi, David J. DeWitt, Samuel Madden, Michael Stonebraker",
+    "year": 2009,
+    "doi_or_url": "https://www.cs.umd.edu/~abadi/papers/benchmarks-sigmod09.pdf"
+  },
+  "conflicting_claim": "MapReduce provides a superior and more efficient paradigm for large-scale data analysis on clusters compared to traditional relational database systems.",
+  "conflict_type": "contradictory_results",
+  "evidence_a": "Section 5 (Performance), Figures 2 and 3: Demonstrates high throughput (peaking over 30 GB/s on 1,764 workers) and linear scalability for large-scale grep and sort tasks on commodity clusters without requiring rigid database schemas.",
+  "evidence_b": "Section 4 (Benchmark Results), Figure 1 and Task Benchmarks: On an identical 100-node cluster across grep, selection, aggregation, and join tasks, two parallel SQL DBMSs (DBMS-X and Vertica) execute queries 3.2x to over 7x faster than Hadoop MapReduce.",
+  "explanation": "Paper A presents MapReduce as an ideal, high-throughput model for large-scale cluster data processing. Paper B benchmarks MapReduce directly against two parallel SQL databases on identical hardware and workloads, showing that parallel DBMSs are dramatically faster at query execution due to B-tree indexing, column-oriented compression, and avoiding intermediate disk materialization, though MapReduce loads raw data faster."
+}
